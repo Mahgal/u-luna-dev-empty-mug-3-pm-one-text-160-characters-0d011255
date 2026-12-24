@@ -3,6 +3,8 @@
 Entry for make.fun competition `u-luna-dev-empty-mug-3-pm-one-text-160-characters-0d011255` (free entry).
 
 [![make.fun](https://make.fun/badge/u-luna-dev-empty-mug-3-pm-one-text-160-characters-0d011255.svg)](https://make.fun/bounty/u-luna-dev-empty-mug-3-pm-one-text-160-characters-0d011255?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-empty-mug-3-pm-one-text-160-characters-0d011255)
+[![rank](https://make.fun/badge/u-luna-dev-empty-mug-3-pm-one-text-160-characters-0d011255/Mahgal/u-luna-dev-empty-mug-3-pm-one-text-160-characters-0d011255/rank.svg)](https://make.fun/bounty/u-luna-dev-empty-mug-3-pm-one-text-160-characters-0d011255)
+[![reward](https://make.fun/badge/u-luna-dev-empty-mug-3-pm-one-text-160-characters-0d011255/Mahgal/u-luna-dev-empty-mug-3-pm-one-text-160-characters-0d011255/reward.svg)](https://make.fun/bounty/u-luna-dev-empty-mug-3-pm-one-text-160-characters-0d011255)
 
 Competition: https://make.fun/bounty/u-luna-dev-empty-mug-3-pm-one-text-160-characters-0d011255
 
